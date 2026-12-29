@@ -36,6 +36,12 @@ mod tests {
     use super::parse_rules;
 
     #[test]
+    fn sample_config_matches_demo() {
+        let rules = parse_rules(include_str!("../demo.rules"));
+        assert_eq!(rules, vec!["192.168.1.", "10.0.0.42"]);
+    }
+
+    #[test]
     fn parses_deny_lines() {
         let config = "
             # comment

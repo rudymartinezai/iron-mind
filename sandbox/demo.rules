@@ -1,0 +1,3 @@
+# Match source substrings in the built-in packet set.
+deny 192.168.1.
+deny 10.0.0.42
